@@ -1,0 +1,16 @@
+{
+  "INPAINT": true,
+  "INPMODEL": "diffusion-07d1481a",
+  "INPSEED": 1,
+  "INPNSAMP": 8,
+  "INPSTEPS": 25,
+  "INPFRAC": 0.00498,
+  "INPCONF": 2.5718,
+  "INPQ1": 0.8814,
+  "INPQ2": 0.0804,
+  "INPQ3": 0.0382,
+  "ORIGMD5": "91e49dc33794108a58d974bd1d7b3555",
+  "sci_md5": "801035d81fd26ed6ed98fc02790d349d",
+  "tiles": 332,
+  "rmse_in_mask_sigma": 51.27739715576172
+}

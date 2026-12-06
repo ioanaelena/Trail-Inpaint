@@ -1,0 +1,6 @@
+*.fits
+data/*.npz
+results/*.npz
+results/old_buggy_sampler/
+.venv/
+.idea/

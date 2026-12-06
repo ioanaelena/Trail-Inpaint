@@ -1,0 +1,56 @@
+{
+  "median_rel_bias": {
+    "0-25%": {
+      "Biharmonic interpolation": 0.156,
+      "Diffusion (mean of K)": 0.038,
+      "Mask only (sky fill)": -0.204,
+      "U-Net (deterministic)": -0.002
+    },
+    "25-50%": {
+      "Biharmonic interpolation": 0.201,
+      "Diffusion (mean of K)": -0.19,
+      "Mask only (sky fill)": -0.401,
+      "U-Net (deterministic)": -0.026
+    },
+    "50-75%": {
+      "Biharmonic interpolation": 0.174,
+      "Diffusion (mean of K)": -0.448,
+      "Mask only (sky fill)": -0.656,
+      "U-Net (deterministic)": -0.095
+    },
+    "75-100%": {
+      "Biharmonic interpolation": -0.078,
+      "Diffusion (mean of K)": -0.726,
+      "Mask only (sky fill)": -0.858,
+      "U-Net (deterministic)": -0.375
+    }
+  },
+  "median_abs_rel_err": {
+    "0-25%": {
+      "Biharmonic interpolation": 0.156,
+      "Diffusion (mean of K)": 0.064,
+      "Mask only (sky fill)": 0.204,
+      "U-Net (deterministic)": 0.021
+    },
+    "25-50%": {
+      "Biharmonic interpolation": 0.223,
+      "Diffusion (mean of K)": 0.2,
+      "Mask only (sky fill)": 0.401,
+      "U-Net (deterministic)": 0.09
+    },
+    "50-75%": {
+      "Biharmonic interpolation": 0.208,
+      "Diffusion (mean of K)": 0.452,
+      "Mask only (sky fill)": 0.656,
+      "U-Net (deterministic)": 0.156
+    },
+    "75-100%": {
+      "Biharmonic interpolation": 0.234,
+      "Diffusion (mean of K)": 0.726,
+      "Mask only (sky fill)": 0.858,
+      "U-Net (deterministic)": 0.375
+    }
+  },
+  "diffusion_90pct_interval_coverage": 0.4583333333333333,
+  "diffusion_interval_rel_width_median": 0.4243122052723449
+}
